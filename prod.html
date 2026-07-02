@@ -1,0 +1,430 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penerimaan Mahasiswa Baru Universitas Medan Area</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+		
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            background: #F0F8FF;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            height: 75px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+
+        .nav-links a.active {
+            background: #FFD700;
+            padding: 0.5rem 1rem;
+        }
+
+        .hero {
+            position: relative;
+            height: 90vh;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('2.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            padding: 0 5%;
+        }
+
+        .hero-content {
+            color: white;
+        }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .register-link {
+            display: inline-block;
+            background: #FF8C00;
+            color: white;
+            text-decoration: none;
+            padding: 0.8rem 2rem;
+            border-radius: 4px;
+            margin-top: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .search-icon {
+            font-size: 1.2rem;
+            color: #333;
+        }
+
+        .class="active" {
+            animation: fadeIn 0.5s ease forwards;
+        }
+
+        .class="active"(1) { animation-delay: 0.1s; }
+        .class="active"(2) { animation-delay: 0.2s; }
+        .team-member:nth-child(3) { animation-delay: 0.3s; }
+        .team-member:nth-child(4) { animation-delay: 0.4s; }
+        .team-member:nth-child(5) { animation-delay: 0.5s; }
+        .team-member:nth-child(6) { animation-delay: 0.6s; }
+        .team-member:nth-child(7) { animation-delay: 0.7s; }
+        .team-member:nth-child(8) { animation-delay: 0.8s; }
+        .team-member:nth-child(9) { animation-delay: 0.9s; }
+        .team-member:nth-child(10) { animation-delay: 1.0s; }
+        .team-member:nth-child(11) { animation-delay: 1.1s; }
+        .team-member:nth-child(12) { animation-delay: 1.2s; }
+        .team-member:nth-child(13) { animation-delay: 1.3s; }
+        .team-member:nth-child(14) { animation-delay: 1.4s; }
+    </style>
+    </style>
+</head>
+<body>
+    <nav>
+         <img src="1.png" alt="Logo Universitas Medan Area" class="logo">
+        <div class="nav-links">
+            <a href="Ini adalah Beranda.html" class="active">Beranda</a>
+            <a href="prod.html" class="active">Prodi</a>
+            <a href="form pendaftaran.html" class="active">Daftar</a>
+            <a href="asli untuk lokasi.html" class="active">Kontak</a>
+             <a href="Tentang Us.html" class="active">Tentang Kami</a>
+            <a href="https://maps.app.goo.gl/zGkkJYcSMcsqqgS59" class="search-icon">📍</a>
+        </div>
+    </nav>
+
+    <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program Studi UMA</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: #333;
+        }
+
+        .program-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .program-btn {
+            width: 300px;
+            padding: 1rem;
+            text-align: center;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .s1 { background: linear-gradient(to bottom, #006994, #004d6a); }
+
+        .fakultas-filter {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+
+        .fakultas-btn {
+            padding: 0.5rem 1rem;
+            border: 1px solid #ddd;
+            background: white;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .fakultas-btn.active {
+            background: #000;
+            color: white;
+            border-color: #000;
+        }
+
+        .prodi-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2px;
+            background: #fff;
+            margin-top: 2rem;
+        }
+
+        .prodi-item {
+            background: linear-gradient(to bottom, #006994, #004d6a);
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+	.hero {
+            position: relative;
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('students-background.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            padding: 0 5%;
+        }
+
+
+        .prodi-item:hover {
+            background: linear-gradient(to bottom, #004d6a, #006994);
+        }
+
+        @media (max-width: 768px) {
+            .program-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .prodi-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .container {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Program Studi</h1>
+
+        <div class="program-buttons">
+            <a href="web 2.html" class="program-btn s1">Program Sarjana (S1)</a> <br>
+
+       
+          
+        </div>
+
+        <div class="fakultas-filter">
+            <button class="fakultas-btn active">Fakultas Teknik</button> </div>
+<Button>
+
+<div style="
+
+    background: url('3.jpg') center center;
+    background-size: cover;
+    background-color: #000080;
+    position: relative;
+    width: 300px;
+    overflow: hidden;">
+    
+    <!-- Navy blue overlay -->
+    <div style="
+        background-color: rgba(0, 0, 128, 0.8);
+        padding: 20px;
+        text-align: center;">
+        
+        <!-- Text content -->
+        <span style="
+            color: white;
+            font-size: 24px;
+            font-family: Arial, sans-serif;
+            position: relative;
+            z-index: 2;">
+            Teknik Informatika
+	
+	
+        </span>
+    </div>
+</div>
+</button>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #ffffff;
+        }
+        .header {
+            background: linear-gradient(135deg, #000080 0%, #0000cc 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 32px;
+            text-align: center;
+        }
+        .intro {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border-left: 5px solid #000080;
+            line-height: 1.8;
+        }
+        .section {
+            margin-bottom: 40px;
+        }
+        .section-title {
+            color: #000080;
+            font-size: 24px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #000080;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .feature-item {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .feature-item:hover {
+            transform: translateY(-5px);
+        }
+        .career-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        .career-item {
+            background: #f0f0ff;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        .career-item:hover {
+            background: #000080;
+            color: white;
+        }
+        .highlight {
+            color: #000080;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    
+        <div class="intro">
+            <p>Selamat datang di dunia inovasi digital! Program Studi Teknik Informatika UMA merupakan gerbang menuju masa depan teknologi. Kami membentuk para pionir teknologi yang tidak hanya memahami, tetapi juga menciptakan solusi digital untuk tantangan masa depan. Program studi ini dirancang untuk melahirkan talenta-talenta unggul yang akan menjadi pemimpin dalam revolusi industri digital.</p>
+            <p>Dengan kurikulum yang dinamis dan selalu diperbarui sesuai perkembangan industri, kami mempersiapkan mahasiswa untuk menjadi profesional TI yang kompeten, inovatif, dan siap berkompetisi di tingkat global.</p>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Fokus Pembelajaran</h2>
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <h3>Software Development</h3>
+                    <p>Kuasai seni pemrograman dan pengembangan perangkat lunak modern dengan teknologi terkini.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Cyber Security</h3>
+                    <p>Pelajari teknik keamanan siber dan proteksi sistem informasi tingkat lanjut.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Artificial Intelligence</h3>
+                    <p>Eksplorasi dunia AI, Machine Learning, dan implementasinya dalam solusi bisnis.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Mobile & Web</h3>
+                    <p>Kembangkan aplikasi modern untuk berbagai platform dan perangkat.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Cloud & Big Data</h3>
+                    <p>Kelola dan analisis data skala besar dengan teknologi cloud terkini.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>IoT & Robotika</h3>
+                    <p>Ciptakan solusi pintar dengan mengintegrasikan perangkat dan sistem otomasi.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Peluang Karir Menjanjikan</h2>
+            <div class="career-list">
+                <div class="career-item">Software Engineer</div>
+                <div class="career-item">AI/ML Specialist</div>
+                <div class="career-item">Security Expert</div>
+                <div class="career-item">Data Scientist</div>
+                <div class="career-item">DevOps Engineer</div>
+                <div class="career-item">Solution Architect</div>
+                <div class="career-item">Tech Consultant</div>
+                <div class="career-item">Digital Entrepreneur</div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2 class="section-title">Keunggulan Program</h2>
+            <div class="feature-grid">
+                <div class="feature-item">
+                    <h3>Kurikulum Industri</h3>
+                    <p>Dirancang bersama praktisi industri untuk memastikan relevansi dengan kebutuhan pasar.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Praktik Langsung</h3>
+                    <p>Lebih dari 60% pembelajaran berbasis praktik dan proyek nyata.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Sertifikasi Profesional</h3>
+                    <p>Persiapan dan dukungan untuk mendapatkan sertifikasi industri yang diakui global.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>s

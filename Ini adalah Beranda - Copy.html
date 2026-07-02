@@ -1,0 +1,399 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penerimaan Mahasiswa Baru Universitas Medan Area</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+		
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            background: #F0F8FF;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            height: 75px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+
+        .nav-links a.active {
+            background: #FFD700;
+            padding: 0.5rem 1rem;
+        }
+
+        .hero {
+            position: relative;
+            height: 90vh;
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('2.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            padding: 0 5%;
+        }
+
+        .hero-content {
+            color: white;
+        }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .register-link {
+            display: inline-block;
+            background: #FF8C00;
+            color: white;
+            text-decoration: none;
+            padding: 0.8rem 2rem;
+            border-radius: 4px;
+            margin-top: 1rem;
+            font-size: 1.2rem;
+        }
+
+        .search-icon {
+            font-size: 1.2rem;
+            color: #333;
+        }
+	
+	.
+    </style>
+
+</head>
+<body>
+    <nav>
+        <img src="1.png" alt="Logo Universitas Medan Area" class="logo">
+        <div class="nav-links">
+            <a href="Ini adalah Beranda.html" class="active">Beranda</a>
+            <a href="prod.html" class="active">Prodi</a>
+            <a href="form pendaftaran.html" class="active">Daftar</a>
+            <a href="asli untuk lokasi.html" class="active">Kontak</a>
+            <a href="Tentang Us.html" class="active">Tentang Kami</a>
+            <a href="https://maps.app.goo.gl/zGkkJYcSMcsqqgS59" class="search-icon">📍</a>
+        </div>
+    </nav>
+
+  
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Mahasiswa Baru</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        .header {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+        .container {
+            max-width: 1200px;
+            margin:   0;
+            padding: 2rem;
+        }
+        .info-box {
+            background-color: #f5f5f5;
+            border-radius: 8px;
+            padding: 2rem;
+            margin: 2rem 0;
+        }
+        .steps {
+            margin: 2rem 0;
+        }
+        .step-item {
+            display: flex;
+            margin-bottom: 1.5rem;
+            align-items: start;
+        }
+        .step-number {
+            background-color: #003366;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 1rem;
+            flex-shrink: 0;
+        }
+        .register-btn {
+            background-color: #ff5722;
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 4px;
+            font-size: 1.2rem;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: background-color 0.3s;
+        }
+        .register-btn:hover {
+            background-color: #f4511e;
+        }
+        .cta-section {
+            text-align: center;
+            margin: 3rem 0;
+        }
+    </style>
+</head>
+<body>
+   <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Pendaftaran Mahasiswa Baru</title>
+    <style>
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideInFromTop {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideInFromBottom {
+            from {
+                transform: translateY(50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes scaleIn {
+            from {
+                transform: scale(1.1);
+            }
+            to {
+                transform: scale(1);
+            }
+        }
+
+        .header-container {
+            position: relative;
+            width: 100%;
+            height: 300px;
+            overflow: hidden;
+            animation: fadeIn 1s ease-out;
+        }
+
+        .header-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+                        url('background-image.jpg');
+            background-size: cover;
+            background-position: center;
+            filter: brightness(0.7);
+            animation: scaleIn 1.5s ease-out;
+            transition: filter 0.3s ease;
+        }
+
+        .header-container:hover .header-bg {
+            filter: brightness(0.8);
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            padding-top: 100px;
+            color: white;
+        }
+
+        .header-title {
+            font-size: 2.5em;
+            font-weight: bold;
+            margin-bottom: 10px;
+            font-family: 'Arial', sans-serif;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+            animation: slideInFromTop 1s ease-out;
+            opacity: 0;
+            animation-fill-mode: forwards;
+            animation-delay: 0.3s;
+            transform: translateY(-50px);
+        }
+
+        .header-subtitle {
+            font-size: 1.8em;
+            font-family: 'Arial', sans-serif;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+            animation: slideInFromTop 1s ease-out;
+            opacity: 0;
+            animation-fill-mode: forwards;
+            animation-delay: 0.6s;
+            transform: translateY(-50px);
+        }
+
+        .breadcrumb {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            color: white;
+            font-family: 'Arial', sans-serif;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+            animation: slideInFromBottom 1s ease-out;
+            opacity: 0;
+            animation-fill-mode: forwards;
+            animation-delay: 0.9s;
+        }
+
+        .breadcrumb a {
+            color: #4CAF50;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .breadcrumb a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #4CAF50;
+            transition: width 0.3s ease;
+        }
+
+        .breadcrumb a:hover {
+            color: #45a049;
+        }
+
+        .breadcrumb a:hover::after {
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div class="header-container">
+        <div class="header-bg"></div>
+        <div class="header-content">
+            <h1 class="header-title">Selamat Datang di Portal Pendaftaran Mahasiswa Baru</h1>
+            <div class="header-subtitle">Universitas Masa Depan Cerah</div>
+        </div>
+        <div class="breadcrumb">
+            <span>YOU ARE HERE: </span>
+            <a href="/">Home</a> > Portal Pendaftaran
+        </div>
+    </div>
+</body>
+</html>
+
+    <div class="container">
+        <div class="info-box">
+            <h2>Informasi Pendaftaran</h2>
+            <p>Selamat datang calon mahasiswa baru! Berikut adalah tata cara pendaftaran yang perlu Anda ikuti:</p>
+        </div>
+
+        <div class="steps">
+            <h3>Langkah-langkah Pendaftaran:</h3>
+            
+            <div class="step-item">
+                <div class="step-number">1</div>
+                <div>
+                    <h4>Registrasi/Pendaftaran</h4>
+                    <p>Calon mahasiswa melakukan pendaftaran pada website www.pmb.uma.ac.id dan dilajutkan dengan login menggunakan email yang sudah didaftarkan. Calon mahasiswa dapat mendownload formulir pendaftaran pada akun pmb di menu cetak formulir.</p>
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-number">2</div>
+                <div>
+                    <h4>Pembayaran Biaya Pendaftaran</h4>
+                    <p>Lakukan pembayaran biaya pendaftaran melalui transfer bank ke nomor Virtual Account Bank Mandiri yang tertera di formulir pendaftaran, calon mahasiswa dapat menggunakan Bank Mandiri atau bank lainnya. Simpan bukti pembayaran.</p>
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-number">3</div>
+                <div>
+                    <h4>Tes Potensi Akademik</h4>
+                    <p>Calon mahasiswa yang sudah melakukan pembayaran biaya pendaftaran, selanjutnya dapat melakukan Tes Potensi Akademik (TPA) secara online pada akun pmb ybs.</p>
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-number">4</div>
+                <div>
+                    <h4>Pengisian Data Lengkap</h4>
+                    <p>Calon mahasiswa harus mengisi data diri secara lengkap sesuai dengan ijazah/SKHU, Kartu Tanda Penduduk dan Kartu Keluarga. Pengisian data lengkap dilakukan secara online pada akun pmb ybs.</p>
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-number">5</div>
+                <div>
+                    <h4>Validasi Data dan Penerbitan NIM</h4>
+                    <p>Setelah langkah diatas dilaksanakan, calon mahasiswa dapat melakukan validasi data untuk penerbitan NIM dengan datang langsung ke Kampus I atau Kampus II serta membawa persyaratan berkas pendaftaran, biaya pendidikan tahap I dan biaya administrasi lainnya. Validasi Data dan Penerbitan NIM juga dapat dilakukan secara online dengan mengikuti langkah yang ada pada aplikasi pmb.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="cta-section">
+            <h3>Siap untuk mendaftar?</h3>
+            <p>Klik tombol di bawah ini untuk memulai proses pendaftaran</p>
+            <a href="#" class="register-btn">DAFTAR SEKARANG</a>
+        </div>
+
+        <div class="info-box">
+            <h3>Informasi Tambahan:</h3>
+            <ul>
+                <li>Periode pendaftaran: 1 Juni - 31 Juli 2024</li>
+                <li>Biaya pendaftaran: Rp. 300.000</li>
+                <li>Informasi lebih lanjut hubungi: (021) 1234567</li>
+                <li>Email: pmb@universitascerah.ac.id</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

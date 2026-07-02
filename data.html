@@ -1,0 +1,134 @@
+-- Tabel tidak normal (Unnormalized Form)
+CREATE TABLE Struk_Belanja_Unnormal (
+    NoStruk VARCHAR(10),
+    TanggalBeli DATE,
+    NamaKasir VARCHAR(50),
+    IdKasir VARCHAR(10),
+    ShiftKasir VARCHAR(10),
+    NamaPelanggan VARCHAR(50),
+    NoTelpPelanggan VARCHAR(15),
+    AlamatPelanggan TEXT,
+    NamaBarang VARCHAR(100),
+    HargaBarang DECIMAL(10,2),
+    JumlahBeli INT,
+    TotalHarga DECIMAL(10,2)
+);
+
+-- First Normal Form (1NF)
+-- Menghilangkan value yang berulang, memastikan atomic values
+
+CREATE TABLE Struk_1NF (
+    NoStruk VARCHAR(10),
+    TanggalBeli DATE,
+    IdKasir VARCHAR(10),
+    NamaKasir VARCHAR(50),
+    ShiftKasir VARCHAR(10),
+    IdPelanggan VARCHAR(10),
+    NamaBarang VARCHAR(100),
+    HargaBarang DECIMAL(10,2),
+    JumlahBeli INT,
+    TotalHarga DECIMAL(10,2),
+    PRIMARY KEY (NoStruk, NamaBarang)
+);
+
+CREATE TABLE Pelanggan_1NF (
+    IdPelanggan VARCHAR(10),
+    NamaPelanggan VARCHAR(50),
+    NoTelpPelanggan VARCHAR(15),
+    AlamatPelanggan TEXT,
+    PRIMARY KEY (IdPelanggan)
+);
+
+-- Second Normal Form (2NF)
+-- Menghilangkan partial dependency
+
+CREATE TABLE Struk_Header_2NF (
+    NoStruk VARCHAR(10),
+    TanggalBeli DATE,
+    IdKasir VARCHAR(10),
+    IdPelanggan VARCHAR(10),
+    PRIMARY KEY (NoStruk)
+);
+
+CREATE TABLE Struk_Detail_2NF (
+    NoStruk VARCHAR(10),
+    KodeBarang VARCHAR(10),
+    JumlahBeli INT,
+    TotalHarga DECIMAL(10,2),
+    PRIMARY KEY (NoStruk, KodeBarang),
+    FOREIGN KEY (NoStruk) REFERENCES Struk_Header_2NF(NoStruk)
+);
+
+CREATE TABLE Barang_2NF (
+    KodeBarang VARCHAR(10),
+    NamaBarang VARCHAR(100),
+    HargaBarang DECIMAL(10,2),
+    PRIMARY KEY (KodeBarang)
+);
+
+-- Third Normal Form (3NF)
+-- Menghilangkan transitive dependency
+
+CREATE TABLE Struk_Header_3NF (
+    NoStruk VARCHAR(10),
+    TanggalBeli DATE,
+    IdKasir VARCHAR(10),
+    IdPelanggan VARCHAR(10),
+    PRIMARY KEY (NoStruk),
+    FOREIGN KEY (IdKasir) REFERENCES Kasir_3NF(IdKasir),
+    FOREIGN KEY (IdPelanggan) REFERENCES Pelanggan_3NF(IdPelanggan)
+);
+
+CREATE TABLE Struk_Detail_3NF (
+    NoStruk VARCHAR(10),
+    KodeBarang VARCHAR(10),
+    JumlahBeli INT,
+    TotalHarga DECIMAL(10,2),
+    PRIMARY KEY (NoStruk, KodeBarang),
+    FOREIGN KEY (NoStruk) REFERENCES Struk_Header_3NF(NoStruk),
+    FOREIGN KEY (KodeBarang) REFERENCES Barang_3NF(KodeBarang)
+);
+
+CREATE TABLE Kasir_3NF (
+    IdKasir VARCHAR(10),
+    NamaKasir VARCHAR(50),
+    ShiftKasir VARCHAR(10),
+    PRIMARY KEY (IdKasir)
+);
+
+CREATE TABLE Pelanggan_3NF (
+    IdPelanggan VARCHAR(10),
+    NamaPelanggan VARCHAR(50),
+    NoTelpPelanggan VARCHAR(15),
+    AlamatPelanggan TEXT,
+    PRIMARY KEY (IdPelanggan)
+);
+
+CREATE TABLE Barang_3NF (
+    KodeBarang VARCHAR(10),
+    NamaBarang VARCHAR(100),
+    HargaBarang DECIMAL(10,2),
+    PRIMARY KEY (KodeBarang)
+);
+
+-- Contoh Data
+INSERT INTO Kasir_3NF VALUES
+('K001', 'Ani', 'Pagi'),
+('K002', 'Budi', 'Siang');
+
+INSERT INTO Pelanggan_3NF VALUES
+('P001', 'Rudi', '08123456789', 'Jl. Merdeka No. 10'),
+('P002', 'Siti', '08987654321', 'Jl. Sudirman No. 15');
+
+INSERT INTO Barang_3NF VALUES
+('B001', 'Mie Instant', 3000),
+('B002', 'Susu UHT', 15000);
+
+INSERT INTO Struk_Header_3NF VALUES
+('S001', '2024-03-01', 'K001', 'P001'),
+('S002', '2024-03-01', 'K002', 'P002');
+
+INSERT INTO Struk_Detail_3NF VALUES
+('S001', 'B001', 2, 6000),
+('S001', 'B002', 1, 15000),
+('S002', 'B001', 3, 9000);
